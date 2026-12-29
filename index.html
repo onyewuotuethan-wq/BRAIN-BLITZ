@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17133b">
+  <title>BRAIN BLITZ — Science Quiz Arena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar"><a class="brand" href="#">⚡ BRAIN BLITZ</a><span class="tag">SCIENCE QUIZ ARENA</span></header>
+    <section id="home" class="panel hero">
+      <div class="orb">🧠</div>
+      <p class="eyebrow">THINK FAST. LEARN BIG.</p>
+      <h1>Ready to<br><span>BLITZ</span> your brain?</h1>
+      <p class="intro">Take on science questions, build your streak and become a quiz champion.</p>
+      <label for="level">Choose your class level</label>
+      <select id="level">
+        <option value="JSS1">JSS 1</option><option value="JSS2">JSS 2</option><option value="JSS3">JSS 3</option>
+        <option value="SS1">SS 1</option><option value="SS2">SS 2</option><option value="SS3">SS 3</option>
+      </select>
+      <button id="start" class="primary">START THE BLITZ <span>→</span></button>
+      <div class="mini-stats"><span>📚 6 class levels</span><span>🔬 Science challenge</span><span>🏆 Beat your best</span></div>
+    </section>
+    <section id="quiz" class="panel quiz hidden">
+      <div class="quiz-head"><span id="levelLabel" class="tag">JSS 1</span><span id="progressText">QUESTION 1 / 10</span></div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="stats"><div>⭐ SCORE <b id="score">0</b></div><div>🔥 STREAK <b id="streak">0</b></div><div>⏱️ TIME <b id="timer">20</b></div></div>
+      <p id="topic" class="eyebrow">BIOLOGY</p>
+      <h2 id="question">Question appears here</h2>
+      <div id="answers" class="answers"></div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+      <button id="next" class="primary hidden">NEXT QUESTION →</button>
+    </section>
+    <section id="result" class="panel hero hidden">
+      <div class="orb">🏆</div><p class="eyebrow">BLITZ COMPLETE</p>
+      <h1 id="resultTitle">Great work!</h1><p id="resultMessage" class="intro"></p>
+      <div class="result-score"><b id="finalScore">0</b><span>POINTS</span></div>
+      <p id="resultDetail"></p>
+      <button id="again" class="primary">PLAY AGAIN ↻</button>
+      <button id="homeBtn" class="secondary">CHANGE CLASS</button>
+    </section>
+    <footer>Curiosity is your superpower. Keep learning. ✦</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
