@@ -9,7 +9,17 @@ JSS1:[
 ["CHEMISTRY","Water freezes at what temperature on the Celsius scale?",["0°C","10°C","50°C","100°C"],0,"Pure water freezes at 0°C under standard pressure."],
 ["BIOLOGY","Which gas do humans need for respiration?",["Nitrogen","Carbon dioxide","Oxygen","Hydrogen"],2,"Humans use oxygen during cellular respiration."],
 ["PHYSICS","Which material is usually a good electrical conductor?",["Rubber","Plastic","Copper","Wood"],2,"Copper allows electric current to pass through easily."],
-["ENVIRONMENT","Which action helps reduce waste?",["Littering","Recycling","Burning plastic","Dumping in rivers"],1,"Recycling turns used materials into useful new products."]
+["ENVIRONMENT","Which action helps reduce waste?",["Littering","Recycling","Burning plastic","Dumping in rivers"],1,"Recycling turns used materials into useful new products."],
+["BIOLOGY","Which part of the human body is used for breathing?",["Heart","Lungs","Stomach","Liver"],1,"The lungs take in oxygen and remove carbon dioxide."],
+["CHEMISTRY","Which of these is a mixture?",["Pure gold","Distilled water","Air","Oxygen"],2,"Air is a mixture of several gases."],
+["PHYSICS","What is the unit of temperature commonly used in science?",["Metre","Kilogram","Degree Celsius","Newton"],2,"Temperature is commonly measured in degrees Celsius."],
+["BIOLOGY","Which nutrient helps the body grow and repair tissues?",["Protein","Water","Salt","Fibre"],0,"Proteins are needed for growth and tissue repair."],
+["ENVIRONMENT","Which of these is a renewable source of energy?",["Coal","Petrol","Sunlight","Diesel"],2,"Sunlight is naturally replenished."],
+["PHYSICS","A push or pull is known as…",["Energy","Force","Mass","Volume"],1,"A force is a push or pull."],
+["CHEMISTRY","Which gas do plants take in during photosynthesis?",["Oxygen","Carbon dioxide","Nitrogen","Hydrogen"],1,"Plants use carbon dioxide to make food."],
+["BIOLOGY","Which sense organ detects sound?",["Eye","Nose","Ear","Tongue"],2,"The ear detects sound."],
+["PHYSICS","What is the standard unit of length?",["Metre","Litre","Gram","Second"],0,"Length is measured in metres."],
+["ENVIRONMENT","What is the careful use of natural resources called?",["Pollution","Conservation","Erosion","Deforestation"],1,"Conservation protects resources for the future."]
 ],
 JSS2:[
 ["BIOLOGY","Which blood cells help defend the body against disease?",["Red blood cells","White blood cells","Platelets","Plasma"],1,"White blood cells are part of the immune system."],
@@ -21,7 +31,17 @@ JSS2:[
 ["BIOLOGY","Which process do green plants use to make food?",["Digestion","Photosynthesis","Fermentation","Transpiration"],1,"Photosynthesis uses light energy to make food."],
 ["PHYSICS","Which travels faster in a vacuum?",["Sound","Light","Both equally","Neither"],1,"Light can travel through a vacuum; sound needs a medium."],
 ["CHEMISTRY","Which method separates sand from water?",["Evaporation only","Filtration","Magnetism","Freezing"],1,"A filter traps sand while water passes through."],
-["ENVIRONMENT","The long-term average weather of a place is its…",["Climate","Season","Forecast","Humidity"],0,"Climate describes long-term weather patterns."]
+["ENVIRONMENT","The long-term average weather of a place is its…",["Climate","Season","Forecast","Humidity"],0,"Climate describes long-term weather patterns."],
+["BIOLOGY","Which part of a flower produces pollen?",["Stigma","Anther","Ovary","Petal"],1,"The anther produces pollen grains."],
+["CHEMISTRY","Which symbol represents sodium?",["S","So","Na","N"],2,"Na is the chemical symbol for sodium."],
+["PHYSICS","What is the unit of energy?",["Joule","Newton","Metre","Second"],0,"Energy is measured in joules."],
+["BIOLOGY","Which nutrient is the body's main quick energy source?",["Carbohydrate","Vitamin","Mineral","Water"],0,"Carbohydrates are a major energy source."],
+["CHEMISTRY","What is the change from gas to liquid called?",["Melting","Condensation","Sublimation","Freezing"],1,"Condensation changes a gas into a liquid."],
+["PHYSICS","Which instrument measures temperature?",["Ammeter","Thermometer","Barometer","Ruler"],1,"A thermometer measures temperature."],
+["BIOLOGY","What is the largest organ of the human body?",["Heart","Skin","Liver","Lung"],1,"The skin is the body's largest organ."],
+["ENVIRONMENT","Which practice can prevent soil erosion?",["Removing all trees","Planting cover crops","Overgrazing","Burning vegetation"],1,"Plant cover helps hold soil in place."],
+["CHEMISTRY","A substance that cannot be broken down chemically into simpler substances is an…",["Element","Mixture","Solution","Compound"],0,"An element contains one type of atom."],
+["PHYSICS","What type of energy does a moving object have?",["Potential","Kinetic","Chemical","Nuclear"],1,"Moving objects possess kinetic energy."]
 ],
 JSS3:[
 ["BIOLOGY","What is the basic structural and functional unit of life?",["Tissue","Organ","Cell","System"],2,"Cells are the basic units of living organisms."],
@@ -33,7 +53,17 @@ JSS3:[
 ["BIOLOGY","Which organism is a producer in a food chain?",["Grass","Goat","Lion","Mushroom"],0,"Green plants make their own food and are producers."],
 ["PHYSICS","An instrument used to measure electric current is a…",["Voltmeter","Ammeter","Thermometer","Barometer"],1,"An ammeter measures electric current."],
 ["CHEMISTRY","What is formed when an acid reacts with a base?",["Salt and water","Only oxygen","Sugar","Hydrogen only"],0,"Neutralisation usually produces salt and water."],
-["ENVIRONMENT","Which gas is strongly linked to the enhanced greenhouse effect?",["Oxygen","Helium","Carbon dioxide","Neon"],2,"Carbon dioxide is an important greenhouse gas."]
+["ENVIRONMENT","Which gas is strongly linked to the enhanced greenhouse effect?",["Oxygen","Helium","Carbon dioxide","Neon"],2,"Carbon dioxide is an important greenhouse gas."],
+["BIOLOGY","Which blood component helps clotting?",["Platelets","Red cells","Plasma only","White cells"],0,"Platelets help the blood clot."],
+["CHEMISTRY","What is the chemical symbol for iron?",["Ir","I","Fe","In"],2,"Fe is the symbol for iron."],
+["PHYSICS","What is the unit of electrical potential difference?",["Ampere","Volt","Ohm","Watt"],1,"Potential difference is measured in volts."],
+["BIOLOGY","Which structure connects muscle to bone?",["Ligament","Tendon","Cartilage","Nerve"],1,"Tendons connect muscles to bones."],
+["CHEMISTRY","What is the name of NaCl?",["Calcium carbonate","Sodium chloride","Sodium hydroxide","Hydrogen chloride"],1,"NaCl is sodium chloride, common table salt."],
+["PHYSICS","Which form of heat transfer can occur through a vacuum?",["Conduction","Convection","Radiation","All three"],2,"Radiation does not require a material medium."],
+["BIOLOGY","Which type of reproduction involves one parent?",["Sexual","Asexual","Cross-pollination","Fertilisation"],1,"Asexual reproduction involves a single parent."],
+["ENVIRONMENT","The gradual wearing away of rocks is called…",["Erosion","Weathering","Condensation","Deposition"],1,"Weathering breaks down rocks in place."],
+["CHEMISTRY","A substance that turns blue litmus red is usually…",["An acid","A base","A neutral salt","A metal"],0,"Acids turn blue litmus paper red."],
+["PHYSICS","What is the formula for density?",["Mass × volume","Mass ÷ volume","Volume ÷ mass","Weight × time"],1,"Density equals mass divided by volume."]
 ],
 SS1:[
 ["BIOLOGY","Which organelle is the main site of aerobic respiration?",["Ribosome","Mitochondrion","Chloroplast","Nucleus"],1,"Mitochondria release usable energy during aerobic respiration."],
@@ -45,7 +75,17 @@ SS1:[
 ["BIOLOGY","What is the name for the movement of water through a selectively permeable membrane?",["Diffusion","Osmosis","Active transport","Translocation"],1,"Osmosis is the net movement of water across a selectively permeable membrane."],
 ["PHYSICS","Which quantity is measured in watts?",["Power","Force","Momentum","Pressure"],0,"The watt is the SI unit of power."],
 ["CHEMISTRY","Which type of bond involves sharing electron pairs?",["Ionic","Covalent","Metallic only","Hydrogen only"],1,"Covalent bonds form when atoms share electron pairs."],
-["BIOLOGY","Which molecule carries hereditary information?",["Starch","DNA","Glucose","Lipid"],1,"DNA stores genetic information in living organisms."]
+["BIOLOGY","Which molecule carries hereditary information?",["Starch","DNA","Glucose","Lipid"],1,"DNA stores genetic information in living organisms."],
+["BIOLOGY","Which blood vessel carries blood away from the heart?",["Vein","Artery","Capillary","Venule"],1,"Arteries carry blood away from the heart."],
+["CHEMISTRY","Which subatomic particle has no electric charge?",["Proton","Electron","Neutron","Positron"],2,"Neutrons are electrically neutral."],
+["PHYSICS","What is the SI unit of acceleration?",["m/s","m/s²","kg/m³","N/m"],1,"Acceleration is measured in metres per second squared."],
+["BIOLOGY","What is the loss of water vapour from plant leaves called?",["Respiration","Transpiration","Translocation","Germination"],1,"Transpiration is water loss, mainly through leaf stomata."],
+["CHEMISTRY","A mixture of a metal with another element is often called an…",["Isotope","Alloy","Ion","Acid"],1,"An alloy is a mixture containing a metal."],
+["PHYSICS","Which quantity is the product of mass and velocity?",["Force","Momentum","Power","Pressure"],1,"Momentum equals mass multiplied by velocity."],
+["BIOLOGY","Which cell structure controls what enters and leaves the cell?",["Cell membrane","Nucleus","Ribosome","Chromosome"],0,"The cell membrane regulates movement into and out of the cell."],
+["CHEMISTRY","What is the formula of methane?",["CH₄","CO₂","C₂H₆","NH₃"],0,"Methane contains one carbon and four hydrogen atoms."],
+["PHYSICS","Which device converts electrical energy to mechanical energy?",["Electric motor","Generator","Transformer","Battery"],0,"An electric motor uses electricity to produce motion."],
+["BIOLOGY","Which plant tissue transports manufactured food?",["Xylem","Phloem","Epidermis","Cambium"],1,"Phloem transports sugars around the plant."]
 ],
 SS2:[
 ["BIOLOGY","Where does protein synthesis take place?",["Ribosomes","Lysosomes","Vacuoles","Centrioles"],0,"Ribosomes assemble amino acids into proteins."],
@@ -57,7 +97,17 @@ SS2:[
 ["BIOLOGY","Which ecological pyramid is always upright?",["Pyramid of numbers","Pyramid of biomass","Pyramid of energy","All pyramids"],2,"Energy decreases at each trophic level, so the energy pyramid is upright."],
 ["PHYSICS","Which lens is thicker at the centre than at the edges?",["Concave","Convex","Plane glass","Cylindrical only"],1,"A convex lens is thicker at its centre."],
 ["CHEMISTRY","A catalyst increases reaction rate by…",["Raising product mass","Lowering activation energy","Increasing atomic number","Removing all heat"],1,"Catalysts provide an alternative pathway with lower activation energy."],
-["BIOLOGY","What is the main role of the xylem in plants?",["Transport sugars","Transport water and minerals","Make seeds","Absorb sunlight"],1,"Xylem transports water and dissolved mineral salts."]
+["BIOLOGY","What is the main role of the xylem in plants?",["Transport sugars","Transport water and minerals","Make seeds","Absorb sunlight"],1,"Xylem transports water and dissolved mineral salts."],
+["BIOLOGY","What is the functional unit of the kidney?",["Neuron","Nephron","Alveolus","Villus"],1,"The nephron filters blood and forms urine."],
+["CHEMISTRY","What is the pH of a neutral solution at 25°C?",["1","7","10","14"],1,"A neutral solution has pH 7 at 25°C."],
+["PHYSICS","What is the unit of capacitance?",["Henry","Farad","Tesla","Weber"],1,"Capacitance is measured in farads."],
+["BIOLOGY","Which part of the brain helps coordinate balance and movement?",["Cerebrum","Cerebellum","Medulla","Hypothalamus"],1,"The cerebellum coordinates balance and movement."],
+["CHEMISTRY","Which gas is produced when many metals react with dilute acids?",["Oxygen","Hydrogen","Nitrogen","Chlorine"],1,"Many metal-acid reactions release hydrogen gas."],
+["PHYSICS","What happens to the resistance of most metals as temperature rises?",["It decreases","It increases","It becomes zero","It never changes"],1,"Metal resistance generally increases with temperature."],
+["BIOLOGY","Which type of immunity develops after vaccination?",["Artificial active","Natural passive","Artificial passive","Innate only"],0,"Vaccination stimulates the body to develop an immune response."],
+["CHEMISTRY","What is the main ore of aluminium?",["Haematite","Bauxite","Galena","Cassiterite"],1,"Bauxite is the principal ore used to obtain aluminium."],
+["PHYSICS","Which equation represents Ohm's law?",["V = IR","P = IV²","F = ma²","W = mg/t"],0,"Ohm's law states that voltage equals current times resistance."],
+["BIOLOGY","Which process moves sugars from leaves to other plant parts?",["Transpiration","Translocation","Osmosis","Diffusion only"],1,"Translocation moves organic nutrients through the phloem."]
 ],
 SS3:[
 ["BIOLOGY","During meiosis, the chromosome number in daughter cells is…",["Doubled","Halved","Unchanged","Tripled"],1,"Meiosis reduces the chromosome number by half."],
@@ -69,7 +119,17 @@ SS3:[
 ["BIOLOGY","Which type of selection favours intermediate phenotypes?",["Directional","Disruptive","Stabilising","Artificial"],2,"Stabilising selection favours intermediate traits."],
 ["PHYSICS","Which principle explains why a transformer works?",["Electromagnetic induction","Conservation of charge only","Radioactivity","Thermal expansion"],0,"A changing magnetic flux induces an electromotive force."],
 ["CHEMISTRY","What is the conjugate base of H₂CO₃ after losing one proton?",["CO₃²⁻","HCO₃⁻","H₃O⁺","OH⁻"],1,"Removing one proton from carbonic acid gives hydrogen carbonate."],
-["BIOLOGY","In a Hardy-Weinberg population, what does p + q represent?",["2","0","1","100"],2,"The frequencies of two alleles sum to 1."]
+["BIOLOGY","In a Hardy-Weinberg population, what does p + q represent?",["2","0","1","100"],2,"The frequencies of two alleles sum to 1."],
+["BIOLOGY","What is the phenotypic ratio in a typical monohybrid cross of two heterozygotes with complete dominance?",["1:1","3:1","9:3:3:1","1:2:1"],1,"The expected phenotype ratio is 3 dominant to 1 recessive."],
+["CHEMISTRY","What is the value of Avogadro's constant approximately?",["6.02 × 10²³ mol⁻¹","3.00 × 10⁸","9.81","1.60 × 10⁻¹⁹"],0,"One mole contains approximately 6.02 × 10²³ particles."],
+["PHYSICS","What is the SI unit of inductance?",["Farad","Henry","Tesla","Ohm"],1,"Inductance is measured in henries."],
+["BIOLOGY","Which enzyme joins DNA fragments during replication?",["Amylase","DNA ligase","Pepsin","Lipase"],1,"DNA ligase joins DNA fragments together."],
+["CHEMISTRY","A reaction that releases heat is described as…",["Endothermic","Exothermic","Reversible only","Isotopic"],1,"Exothermic reactions release heat to their surroundings."],
+["PHYSICS","What is the energy of a photon given by?",["E = hf","E = mv","E = IR","E = mc"],0,"Photon energy equals Planck's constant multiplied by frequency."],
+["BIOLOGY","Which molecule is the final electron acceptor in aerobic respiration?",["Carbon dioxide","Oxygen","Glucose","Nitrogen"],1,"Oxygen accepts electrons at the end of the electron transport chain."],
+["CHEMISTRY","Which functional group is present in alcohols?",["–COOH","–OH","–CHO","–NH₂"],1,"Alcohols contain the hydroxyl group."],
+["PHYSICS","What is the SI unit of radioactivity?",["Gray","Sievert","Becquerel","Joule"],2,"Radioactivity is measured in becquerels."],
+["BIOLOGY","What is the term for a change in the DNA sequence?",["Mutation","Translation","Adaptation","Fertilisation"],0,"A mutation is a change in genetic sequence."]
 ]};
 const $=id=>document.getElementById(id);
 let questions=[],index=0,score=0,streak=0,clock=20,tick=null,locked=false,level="JSS1";
